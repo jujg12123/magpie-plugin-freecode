@@ -1,5 +1,6 @@
 # freecode Magpie / OpenCode 插件
 
+无需安装freecode官方客户端，直接浏览器授权码登录即可使用。
 把 freecode 免费档作为 provider 接入 [Magpie](https://usemagpie.ai)（以及 OpenCode 1.x/2.x）。
 非官方插件：freecode 的免费额度、模型、区域与可用性由上游决定，可能随时变更。
 
