@@ -1,6 +1,7 @@
 {
   "name": "freecode-magpie-plugin",
   "version": "0.1.7",
+  "author": "jujg12123",
   "description": "freecode provider plugin for OpenCode and magpie (unofficial): browser sign-in or pasted credential, live funded models, streaming tool calls and 24h usage",
   "type": "module",
   "main": "./opencode.mjs",
